@@ -25,8 +25,8 @@ See:
 
 CAP applications supports custom code development using Node.js or Java. You can choose Node.js or Java as a programming language and develop applications and use your preferred development environment such as:
 
--   [CDS Command Line Interface \(CLI\)](https://pages.github.tools.sap/cap/docs/tools/cds-cli)
--   [CDS Editors and IDEs](https://pages.github.tools.sap/cap/docs/tools/cds-editors)
+-   [CDS Command Line Interface \(CLI\)](https://cap.cloud.sap/docs/tools/cds-cli)
+-   [CDS Editors and IDEs](https://cap.cloud.sap/docs/tools/cds-editors)
     -   SAP Business Application Studio
     -   Visual Studio Code
     -   IntelliJ
